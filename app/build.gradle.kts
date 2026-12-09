@@ -22,7 +22,7 @@ android {
 
     defaultConfig {
         applicationId = "com.anpaiss.batteryusage"
-        minSdk        = 31
+        minSdk        = 26 // Karoo 2 too (Android 8.1); nothing here needs Android 12
         targetSdk     = 34
         versionCode   = appVersionCode
         versionName   = releaseVersion
